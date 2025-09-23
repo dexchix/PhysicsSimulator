@@ -19,6 +19,9 @@ public:
 	Vec2f& operator *= (float scalar);
 
 	bool operator==(const Vec2f& other) const;
+
+	float Length() const;
+
 	void set(float x, float y);
 	std::string toString()const;
 };

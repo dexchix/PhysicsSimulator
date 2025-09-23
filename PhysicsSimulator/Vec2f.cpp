@@ -48,6 +48,10 @@ bool Vec2f::operator==(const Vec2f& other) const {
 		(fabs(y - other.y) < epsilon);
 }
 
+float Vec2f::Length() const {
+	return sqrtf(x * x + y * y);
+}
+
 void Vec2f::set(float newX, float newY) {
 	x = newX;
 	y = newY;
