@@ -17,7 +17,7 @@ int main()
 
 	sf::Clock clock;
 
-	bool isCoordinateSet;
+	bool isCoordinateSet = false;
 	while (window.isOpen())
 	{
 		sf::Event event;
